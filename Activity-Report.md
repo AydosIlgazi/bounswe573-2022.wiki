@@ -1,3 +1,12 @@
+# Week 2
+
+| Tasks| Duration(hr)| Type Of Work|
+| ------------- |:-------------:| -----:|
+| Django        | 2 |    Learn|
+| Web App       | 3 |    Development|
+| Database      | 1 |    Development|
+
+
 # Week 1
 
 | Tasks| Duration(hr)| Type Of Work|
