@@ -2,7 +2,7 @@
 
 | Tasks| Duration(hr)| Type Of Work|
 | ------------- |:-------------:| -----:|
-| Django        | 2 |    Learn|
+| Django        | 2 |    Research |
 | Web App       | 3 |    Development|
 | Database      | 1 |    Development|
 
