@@ -1,3 +1,10 @@
+# Week 3
+
+| Tasks| Duration(hr)| Type Of Work|
+| ------------- |:-------------:| -----:|
+| Requirements  | 2 |    Research |
+
+
 # Week 2
 
 | Tasks| Duration(hr)| Type Of Work|
