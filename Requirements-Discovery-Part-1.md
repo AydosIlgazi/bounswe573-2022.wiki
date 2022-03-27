@@ -1,4 +1,4 @@
-# Requirement Discovery
+# Requirements Discovery
 
 This section is prepared to understand what will be implemented for co-learning platform. Characters, scenarios and mock-up screens are designed to  discover basic requirements. Scenarios are represented in more abstract than the regular use cases because main goal of this practice is to understand users and their expectations from system.
 
