@@ -40,8 +40,11 @@ by calling backend services in his frontend applications. Therefore, he is prett
 <b><i>Scenario</i></b>: John searches for portrait drawing in the application with beginer level tag. However, since he doesn't know anything about drawing, he first checks whether there are any prerequisites or nice-to-haves for drawing portraits or not. If not he prefers to watch video materials. Also, John wants to inspect other beginners drawings and feedbacks that were given to them. After some courses, John can share his drawings to get feedback from the crowd. Since he is busy person, he doesn't want to follow strict deadlines or courses. Instead, he expects more interactive environment where he can comment others work, ask for advices and follow his progress through uncomplicated roadmaps.
 </td></tr>
 </table>
+
+## Mockup Screens
+
 ![mockups1](https://user-images.githubusercontent.com/32308526/160474073-36f957f9-7539-43a9-a978-e47bb953109e.PNG)
-![mockups2](
+![mockups2](https://user-images.githubusercontent.com/32308526/160474191-88e054ae-03fb-4ad6-af3b-aa040a7ae9fa.PNG)
 ![mockups3](https://user-images.githubusercontent.com/32308526/160474206-76132493-d63f-47d3-b090-d8500e0d4404.PNG)
-https://user-images.githubusercontent.com/32308526/160474191-88e054ae-03fb-4ad6-af3b-aa040a7ae9fa.PNG)
+
 
