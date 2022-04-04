@@ -1,3 +1,21 @@
+# Week 5
+
+| Tasks| Duration(hr)| Type Of Work|
+| ------------- |:-------------:| -----:|
+| Scenarios       | 1 |    Documentation|
+| Mockups         | 2 |    Documentation|
+| Requirements    | 2 |    Specification|
+| Design Diagrams | 3 |    Design|
+| Milestone Report| 2 |    Documentation|
+
+# Week 4
+
+| Tasks| Duration(hr)| Type Of Work|
+| ------------- |:-------------:| -----:|
+| Scenarios     | 2 |    Research   |
+| Mockups       | 1 |    Research |
+
+
 # Week 3
 
 | Tasks| Duration(hr)| Type Of Work|
