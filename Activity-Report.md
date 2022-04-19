@@ -1,3 +1,17 @@
+# Week 7
+
+| Tasks| Duration(hr)| Type Of Work|
+| ------------- |:-------------:| -----:|
+| Implementation | 4 |    Development|
+
+
+# Week 6
+
+| Tasks| Duration(hr)| Type Of Work|
+| ------------- |:-------------:| -----:|
+| Editor Prototype | 3 |    Prototyping|
+
+
 # Week 5
 
 | Tasks| Duration(hr)| Type Of Work|
