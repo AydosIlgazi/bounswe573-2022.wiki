@@ -11,3 +11,4 @@ Wiki presents the following:
 - [Requirements Discovery Part 2](https://github.com/AydosIlgazi/bounswe573-2022/wiki/Requirements-Discovery-Part-2)
 - [Requirements Specification](https://github.com/AydosIlgazi/bounswe573-2022/wiki/Requirements-Specification)
 - [Architecture Design](https://github.com/AydosIlgazi/bounswe573-2022/wiki/Architecture-Design)
+- [Final Deliverables](https://github.com/AydosIlgazi/bounswe573-2022/wiki/Final-Deliverables)
